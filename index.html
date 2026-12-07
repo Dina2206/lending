@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>DEEP — Technology Beyond Limits</title>
+  <meta name="description" content="DEEP — цифровые решения, разработка программного обеспечения и технологии будущего.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND -->
+  <canvas id="deepShader"></canvas>
+  <div class="page-glow"></div>
+
+  <!-- ANIMATED OCEAN -->
+  <div id="oceanFill" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#home" class="logo">DEEP<span>.</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#about">О компании</a>
+      <a href="#services">Услуги</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+
+    <a href="#contact" class="header-button">
+      Обсудить проект <span>↗</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Открыть меню" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="status-dot"></span>
+          DIGITAL TECHNOLOGY STUDIO
+        </div>
+
+        <h1>
+          Погружаемся<br>
+          <span>глубже</span><br>
+          возможностей.
+        </h1>
+
+        <p class="hero-description">
+          Создаём цифровые продукты, которые меняют правила игры.
+          Разработка, дизайн и технологии на глубине новых идей.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="button-primary">
+            Наши проекты <span>↗</span>
+          </a>
+
+          <a href="#about" class="button-secondary">
+            Исследовать <span>↓</span>
+          </a>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-stat">
+            <strong>01—∞</strong>
+            <span>Идеи без границ</span>
+          </div>
+
+          <div class="hero-stat">
+            <strong>DEEP</strong>
+            <span>Технологии будущего</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="scene-label scene-label-top">
+          <span>FIG. 001</span>
+          <span>BIOLUMINESCENCE</span>
+        </div>
+
+        <div class="jellyfish-scene" id="jellyfishScene">
+          <div class="scene-orbit orbit-one"></div>
+          <div class="scene-orbit orbit-two"></div>
+          <div class="scene-light"></div>
+          <div class="jellyfish-glow"></div>
+          <div id="deep3d"></div>
+        </div>
+
+        <div class="scene-label scene-label-bottom">
+          <span>EXPLORING THE UNKNOWN</span>
+          <span>DEPTH / 001</span>
+        </div>
+
+        <div class="floating-note note-one">
+          <span class="note-icon">✳</span>
+          <div>
+            <strong>Innovation</strong>
+            <small>Beyond limits</small>
+          </div>
+        </div>
+
+        <div class="floating-note note-two">
+          <span class="note-pulse"></span>
+          <div>
+            <strong>System online</strong>
+            <small>All systems active</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span></span>
+        SCROLL TO EXPLORE
+      </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="section-heading">
+        <span class="section-index">01 / WHO WE ARE</span>
+        <span class="section-tag">ABOUT DEEP</span>
+      </div>
+
+      <div class="about-grid">
+        <h2>
+          Мы создаём<br>
+          <span>то, чего ещё</span><br>
+          не существует.
+        </h2>
+
+        <div class="about-description">
+          <p>
+            DEEP — команда специалистов, которая превращает сложные
+            технологические задачи в понятные и эффективные цифровые решения.
+          </p>
+
+          <p>
+            Мы объединяем инженерное мышление, современный дизайн
+            и смелый подход к разработке. Для нас нет неизведанных глубин —
+            есть только новые возможности.
+          </p>
+
+          <a href="#contact" class="text-link">
+            Познакомиться с нами <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="about-cards">
+        <article class="info-card">
+          <span class="card-number">01</span>
+          <span class="card-symbol">◈</span>
+          <h3>Технологии</h3>
+          <p>Используем современные инструменты для создания устойчивых цифровых систем.</p>
+        </article>
+
+        <article class="info-card">
+          <span class="card-number">02</span>
+          <span class="card-symbol">✳</span>
+          <h3>Креативность</h3>
+          <p>Находим нестандартные решения и превращаем идеи в запоминающийся опыт.</p>
+        </article>
+
+        <article class="info-card">
+          <span class="card-number">03</span>
+          <span class="card-symbol">⌘</span>
+          <h3>Результат</h3>
+          <p>Создаём продукты, которые решают реальные задачи бизнеса и пользователей.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services">
+      <div class="section-heading">
+        <span class="section-index">02 / WHAT WE DO</span>
+        <span class="section-tag">OUR EXPERTISE</span>
+      </div>
+
+      <div class="services-intro">
+        <h2>От идеи<br>до <span>глубины.</span></h2>
+        <p>Полный цикл цифровой разработки — от первого наброска до готового продукта.</p>
+      </div>
+
+      <div class="service-list">
+
+        <article class="service-item">
+          <span class="service-number">01</span>
+          <div class="service-main">
+            <h3>Web Development</h3>
+            <p>Сайты, платформы и сложные веб-приложения.</p>
+          </div>
+          <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service-item">
+          <span class="service-number">02</span>
+          <div class="service-main">
+            <h3>UI / UX Design</h3>
+            <p>Интерфейсы, в которых эстетика встречается с удобством.</p>
+          </div>
+          <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service-item">
+          <span class="service-number">03</span>
+          <div class="service-main">
+            <h3>Digital Strategy</h3>
+            <p>Цифровые стратегии и технологическое развитие бизнеса.</p>
+          </div>
+          <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service-item">
+          <span class="service-number">04</span>
+          <div class="service-main">
+            <h3>Creative Technology</h3>
+            <p>Интерактивные решения, анимация и 3D-визуализация.</p>
+          </div>
+          <span class="service-arrow">↗</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects section" id="projects">
+      <div class="section-heading">
+        <span class="section-index">03 / SELECTED WORK</span>
+        <span class="section-tag">OUR PROJECTS</span>
+      </div>
+
+      <div class="projects-intro">
+        <h2>Создаём цифровое<br><span>впечатление.</span></h2>
+        <p>Несколько направлений, в которых технологии обретают форму.</p>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project-card project-large">
+          <div class="project-image project-image-one">
+            <span class="project-orb"></span>
+            <span class="project-image-label">01 / DIGITAL ECOSYSTEM</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Ocean Intelligence</h3>
+              <p>Digital platform · Research</p>
+            </div>
+            <span class="project-link">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image project-image-two">
+            <div class="project-abstract-shape"></div>
+            <span class="project-image-label">02 / CREATIVE SYSTEM</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Neural Space</h3>
+              <p>Brand identity · Web design</p>
+            </div>
+            <span class="project-link">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image project-image-three">
+            <div class="project-grid-art"></div>
+            <span class="project-image-label">03 / NEXT GENERATION</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Deep Analytics</h3>
+              <p>Software · Data visualization</p>
+            </div>
+            <span class="project-link">↗</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+      <div class="section-heading">
+        <span class="section-index">04 / LET'S CONNECT</span>
+        <span class="section-tag">CONTACT</span>
+      </div>
+
+      <div class="contact-content">
+        <span class="contact-eyebrow">HAVE AN IDEA?</span>
+        <h2>Пора выйти<br>на <span>новую глубину.</span></h2>
+        <p>Расскажите нам о своей идее. Вместе мы найдём способ воплотить её в жизнь.</p>
+
+        <a href="mailto:hello@deep.studio" class="contact-button">
+          hello@deep.studio <span>↗</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a href="#home" class="logo">DEEP<span>.</span></a>
+    <p>© 2026 DEEP DIGITAL STUDIO</p>
+    <a href="#home" class="back-to-top">BACK TO TOP ↑</a>
+  </footer>
+
+  <!-- THREE.JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- DEEP ANIMATIONS -->
+  <script src="js/deep-shader.js"></script>
+  <script src="js/deep-3d.js"></script>
+  <script src="js/script.js"></script>
+
+  <!-- OCEAN + FISH CURSOR -->
+  <script src="js/ocean-effects.js"></script>
+
+</body>
+</html>
